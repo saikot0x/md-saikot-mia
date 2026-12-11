@@ -63,9 +63,9 @@ const PROFILE = {
 
 const STATS = [
   {value:48,suffix:"",label:"TryHackMe rooms completed"},
-  {value:7,suffix:"",label:"TryHackMe badges"},
+  {value:9,suffix:"",label:"TryHackMe badges"},
   {value:8,suffix:"",label:"Projects listed"},
-  {value:9,suffix:"%",label:"TryHackMe rank (top percent)"}
+  {value:8,suffix:"%",label:"TryHackMe rank (top percent)"}
 ];
 
 const SKILLS = [
