@@ -3,7 +3,7 @@
 
 
 (() => {
-  'use strict';
+  'use strict'; setTimeout(()=>{const seen=new Set();document.querySelectorAll('.hero-socials a,#contact a,.footer-social a').forEach(a=>{const k=(a.closest('.hero-socials')?'h:':'c:')+(a.getAttribute('aria-label')||a.href);if(seen.has(k))a.remove();else seen.add(k);});},0);
   
 
 
