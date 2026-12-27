@@ -62,10 +62,10 @@ const PROFILE = {
 };
 
 const STATS = [
-  {value:48,suffix:"",label:"TryHackMe rooms completed"},
-  {value:9,suffix:"",label:"TryHackMe badges"},
+  {value:90,suffix:"",label:"TryHackMe rooms completed"},
+  {value:10,suffix:"",label:"TryHackMe badges"},
   {value:8,suffix:"",label:"Projects listed"},
-  {value:8,suffix:"%",label:"TryHackMe rank (top percent)"}
+  {value:4,suffix:"%",label:"TryHackMe rank (top percent) • 0x9 Mage"}
 ];
 
 const SKILLS = [
@@ -305,36 +305,7 @@ const PROJECTS = [
   }
 ];
 
-const THM_BADGES = [
-  {
-    "icon": "🔥",
-    "name": "3 Day Streak"
-  },
-  {
-    "icon": "🔥",
-    "name": "7 Day Streak"
-  },
-  {
-    "icon": "🔥",
-    "name": "30 Day Streak"
-  },
-  {
-    "icon": "🐧",
-    "name": "cat linux.txt"
-  },
-  {
-    "icon": "🛡",
-    "name": "Cyber Ready"
-  },
-  {
-    "icon": "🏆",
-    "name": "Gold League"
-  },
-  {
-    "icon": "🔎",
-    "name": "OhSINT"
-  }
-];
+const THM_BADGES = [{"icon":"🔥","name":"3 Day Streak"},{"icon":"🐧","name":"cat linux.txt"},{"icon":"🔥","name":"7 Day Streak"},{"icon":"🛡","name":"Cyber Ready"},{"icon":"🔎","name":"OhSINT"},{"icon":"🌐","name":"World Wide Web"},{"icon":"🌐","name":"Networking Nerd"},{"icon":"🔵","name":"Blue"},{"icon":"🎯","name":"Pentesting Principles"},{"icon":"🔥","name":"30 Day Streak"}];
 
 const EXPERIENCE = [
   {
